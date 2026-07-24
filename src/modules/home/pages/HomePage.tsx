@@ -1,5 +1,5 @@
 import type { AppPage } from '../../common/types'
-import { Button, Grid, Typography, styled } from '@mui/material'
+import { Grid, Typography, styled } from '@mui/material'
 import { MenuCard } from '../components/MenuCard'
 
 const PageTitle = styled(Typography)({
@@ -18,7 +18,7 @@ export function HomePage({ onSelectPage }: HomePageProps) {
         สุ่มข้อมูลทดสอบ
         <br />
       </PageTitle>
-    
+
       <p className="page-subtitle">
         เครื่องมือสุ่มชื่อภาษาไทยและเลขบัตรประชาชน 13 หลักที่ผ่านการคำนวณเลขหลักตรวจสอบ
       </p>
